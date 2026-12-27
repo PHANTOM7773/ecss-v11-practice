@@ -1,9 +1,10 @@
 # ECSS v11 (212-83) — 300-Question Full Syllabus Practice Suite
 
+**Live Quiz (Click to Open):** https://phantom7773.github.io/ecss-v11-practice/
+
 A lightweight, single-file interactive practice web app covering the **EC-Council Certified Security Specialist (ECSS v11 / Exam 212-83)** syllabus with **300 original scenario-based and conceptual questions**.
 
-- **Live Site (Safari / Any Browser):** https://phantom7773.github.io/ecss-v11-practice/
-- **Local File:** `ecss_v11_300_practice.html` (works 100% offline in Safari)
+- **Local Offline Copy:** `ecss_v11_300_practice.html` (runs directly in Safari)
 
 ---
 
